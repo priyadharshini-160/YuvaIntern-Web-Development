@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Priyadharshini's creative web development portfolio.">
+  <title>Priyadharshini | Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <a class="brand" href="#home"><span class="brand-mark">P.</span><span>PRIYA<span class="brand-light">DHARSHINI</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> AVAILABLE FOR LEARNING & COLLABORATION</p>
+        <h1>Turning ideas<br>into <em>digital</em><br>experiences.</h1>
+        <p class="hero-text">Hi, I'm <strong>Priyadharshini</strong> — a Computer Science and Business Systems student who enjoys building thoughtful, useful web experiences.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#projects">Explore my work <span>↘</span></a><a class="text-link" href="#contact">Get in touch</a></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-card">
+          <div class="portrait-top"><span>CREATIVE / CURIOUS</span><span>01 — 04</span></div>
+          <img src="assets/avatar.svg" alt="Abstract illustrated portrait representing Priyadharshini">
+          <div class="portrait-caption"><span>BUILD WITH PURPOSE</span><b>✳</b></div>
+        </div>
+        <div class="floating-note note-one">✦ &nbsp; Always learning</div>
+        <div class="floating-note note-two">HTML · CSS · JS</div>
+      </div>
+      <div class="hero-index">PORTFOLIO / 2026</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 / A LITTLE INTRO</div>
+      <div><h2>Curiosity is my<br><em>starting point.</em></h2><p class="body-copy">I’m a CSBS undergraduate interested in programming and web development. I like taking a problem, breaking it into small steps, and shaping the solution into something people can actually use. I’m currently strengthening my foundations in HTML, CSS, JavaScript, Python and Java.</p><a class="under-link" href="#contact">More about me <span>↗</span></a></div>
+    </section>
+
+    <section class="skills-section" id="skills">
+      <div class="section-wrap">
+        <div class="section-kicker">02 / MY TOOLKIT</div>
+        <div class="skills-heading"><h2>Small steps.<br><em>Strong foundations.</em></h2><p>Tools I’m learning and using to bring ideas to life.</p></div>
+        <ul class="skill-list">
+          <li><span>01</span> HTML5 <b>Structure</b></li><li><span>02</span> CSS3 <b>Visual design</b></li>
+          <li><span>03</span> JavaScript <b>Interactivity</b></li><li><span>04</span> Python <b>Programming</b></li>
+          <li><span>05</span> Java <b>Problem solving</b></li><li><span>06</span> Flask & SQLite <b>Backend basics</b></li>
+        </ul>
+      </div>
+    </section>
+
+    
+<section class="projects-section section-wrap" id="projects">
+  <div class="section-kicker">03 / SELECTED PROJECTS</div>
+
+  <div class="projects-heading">
+    <h2>Things I’ve<br><em>worked on.</em></h2>
+    <p>A few projects that reflect my interest in building practical solutions.</p>
+  </div>
+
+  <div class="project-grid">
+
+    <article class="project-card project-dark">
+      <div class="project-meta"><span>01 / CYBERSECURITY</span><span>↗</span></div>
+      <div class="project-symbol">⌁</div>
+      <h3>DNS Threat<br>Filtering Service</h3>
+      <p>A real-time DNS filtering project designed to detect and block malicious domains using threat intelligence feeds and machine learning techniques.</p>
+      <div class="tags">
+        <span>Python</span><span>Flask</span><span>SQLite</span><span>AI/ML</span>
+      </div>
+    </article>
+
+    <article class="project-card project-lilac">
+      <div class="project-meta"><span>02 / CYBERSECURITY</span><span>↗</span></div>
+      <div class="project-symbol">◇</div>
+      <h3>Quantum-Inspired<br>Cyber Threat Detection</h3>
+      <p>A mini-project exploring quantum-inspired approaches for cyber threat detection in digital signature security.</p>
+      <div class="tags">
+        <span>Cybersecurity</span><span>Digital Signatures</span><span>Quantum-Inspired</span>
+      </div>
+    </article>
+
+    <article class="project-card project-peach">
+      <div class="project-meta"><span>03 / AI & LOGISTICS</span><span>↗</span></div>
+      <div class="project-symbol">✳</div>
+      <h3>MailRoute<br>AI</h3>
+      <p>An AI-assisted logistics project that uses transportation data and a machine learning model to estimate delivery time.</p>
+      <div class="tags">
+        <span>Python</span><span>Flask</span><span>SQLite</span><span>ML</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+    <section class="contact-section" id="contact">
+      <div class="section-wrap contact-layout">
+        <div><div class="section-kicker">04 / SAY HELLO</div><h2>Have an idea?<br><em>Let’s connect.</em></h2><p class="body-copy">I’m open to learning opportunities, feedback and meaningful collaborations.</p><a class="mail-link" href="mailto:hello@example.com">hello@example.com ↗</a></div>
+        <form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); document.getElementById('form-note').textContent='Thanks! This demo form is ready to connect to a backend.';">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell me what’s on your mind..." required></textarea>
+          <button class="button button-light" type="submit">Send message <span>↗</span></button><p id="form-note" class="form-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">P.</span><span>PRIYA<span class="brand-light">DHARSHINI</span></span></a><p>Designed with curiosity & built with care.</p><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
